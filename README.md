@@ -6,7 +6,9 @@
 
 *Many agents. One shared mission.*
 
-[GitHub 仓库](https://github.com/zas921/Asterport) · 默认分支：`main`
+[公开仓库](https://github.com/zas921/Asterport) · 开源发布分支：`opensource`
+
+项目在私有开发仓库的 `main` 上持续开发，公开仓库只接收已经整理的独立批次。发布方式见 [分批开源说明](docs/release-policy.zh-CN.md)。
 
 Asterport 面向自托管用户，目标是通过统一任务体系连接不同 Agent、工具和设备，支持编程、研究、办公、数据处理及跨设备自动化。
 

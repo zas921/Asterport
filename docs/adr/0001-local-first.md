@@ -6,7 +6,7 @@
 
 ## 当前边界
 
-- 使用独立本地目录 `Asterport`，私有根包名为 `asterport`，内部包采用 `@asterport/*`。按用户后续授权，源码上传至公开仓库 [zas921/Asterport](https://github.com/zas921/Asterport)，主分支为 `main`；尚未注册公开包名或发布产品版本。项目定义见 [Asterport 文档](../asterport.zh-CN.md)。
+- 使用独立本地目录 `Asterport`，私有根包名为 `asterport`，内部包采用 `@asterport/*`。按用户后续要求，持续开发使用私有仓库的 `main`，选定批次发布至公开仓库 [zas921/Asterport](https://github.com/zas921/Asterport) 的 `opensource`；尚未注册公开包名或发布产品版本。发布规则见 [分批开源说明](../release-policy.zh-CN.md)。项目定义见 [Asterport 文档](../asterport.zh-CN.md)。
 - 现有源码作为只读参考。先登记复用清单和来源，当前不复制其运行代码、个人数据和配置。
 - 已落实运行时契约与准入逻辑，并用 Pi SDK＋合成模型、ACP SDK＋合成子进程验证适配器。本轮按用户选择暂不连接真实模型；没有实现数据库、设备执行或完整任务调度。
 - 使用 Node 内建测试器；运行时 SDK 与开发工具按精确版本及 pnpm 锁文件固定。基础准入与生命周期测试保持无第三方依赖，SDK 集成测试在安装依赖后执行。

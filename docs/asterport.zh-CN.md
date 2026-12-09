@@ -209,7 +209,7 @@ v0.1 的重点是让用户能安装并完成可靠的通用任务闭环。Androi
 
 | 对象 | 建议命名 | 当前说明 |
 | --- | --- | --- |
-| 仓库名称 | `Asterport` | [zas921/Asterport](https://github.com/zas921/Asterport)，默认分支 `main` |
+| 公开仓库名称 | `Asterport` | [zas921/Asterport](https://github.com/zas921/Asterport)，发布分支 `opensource`；私有开发主线为 `main` |
 | 私有根包 | `asterport` | 已用于本地工程 |
 | npm scope | `@asterport` | 需核查并取得使用权；未满足前不使用公开安装示例 |
 | 运行时核心包 | `@asterport/runtime-core` | 已用于本地私有包 |
@@ -260,7 +260,7 @@ v0.1 的重点是让用户能安装并完成可靠的通用任务闭环。Androi
 | 项目 | 当前状态 | 后续动作 |
 | --- | --- | --- |
 | 中英文品牌 | 已确认 | 依本文统一使用 |
-| GitHub 仓库 | 已创建公开仓库 [zas921/Asterport](https://github.com/zas921/Asterport) | 使用 `main` 作为主分支 |
+| GitHub 仓库 | 已创建公开仓库 [zas921/Asterport](https://github.com/zas921/Asterport) | 从私有 `main` 选择完整批次发布到 `opensource` |
 | npm scope 与包名 | 尚未取得或核验 | 发布前确定可控 scope，必要时使用明确的替代 scope |
 | 域名 | 尚未取得或核验 | 选定并注册后再写入正式文档 |
 | 应用 ID 与签名 | 尚未确定 | 随客户端打包方案确认 |

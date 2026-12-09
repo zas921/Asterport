@@ -1,0 +1,17 @@
+{
+  "name": "asterport",
+  "version": "0.0.0-m0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.28.2",
+  "engines": { "node": ">=24.13.0 <25" },
+  "scripts": {
+    "preflight": "node scripts/preflight.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --project tsconfig.json",
+    "probe:pi": "node scripts/probe-pi.mjs",
+    "probe:acp": "node scripts/probe-acp.mjs",
+    "m0:local": "node scripts/verify-m0.mjs"
+  },
+  "devDependencies": { "typescript": "5.9.3" }
+}

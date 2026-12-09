@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-12-09T06:07:34.691Z",
+  "node": "24.13.0",
+  "platform": "win32",
+  "lockfileSha256": "de3f27020dbff152042587564a7ec4aa4460d5cea52e4e0a22b599c7cda97ae8",
+  "passed": true,
+  "results": [
+    {
+      "name": "preflight",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 123,
+      "report": {
+        "schemaVersion": 1,
+        "kind": "local-preflight",
+        "node": "24.13.0",
+        "platform": "win32",
+        "checks": [
+          {
+            "name": "node-24.13+",
+            "passed": true
+          },
+          {
+            "name": "pnpm-lockfile",
+            "passed": true
+          },
+          {
+            "name": "@earendil-works/pi-agent-core",
+            "expected": "1.8.0",
+            "actual": "1.8.0",
+            "passed": true
+          },
+          {
+            "name": "@earendil-works/pi-ai",
+            "expected": "1.8.0",
+            "actual": "1.8.0",
+            "passed": true
+          },
+          {
+            "name": "@agentclientprotocol/sdk",
+            "expected": "2.13.2",
+            "actual": "2.13.2",
+            "passed": true
+          },
+          {
+            "name": "typescript",
+            "expected": "5.9.3",
+            "actual": "5.9.3",
+            "passed": true
+          }
+        ],
+        "passed": true,
+        "gitAvailable": true,
+        "liveConfigPresent": {
+          "ASTERPORT_MAGPIE_BASE_URL": false,
+          "ASTERPORT_MAGPIE_API_KEY": false,
+          "ASTERPORT_MAGPIE_MODEL": false
+        },
+        "note": "Presence checks only; no credentials or external model connections are read or tested."
+      }
+    },
+    {
+      "name": "typecheck",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 492
+    },
+    {
+      "name": "tests",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 3985,
+      "tests": 131,
+      "pass": 131,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    {
+      "name": "pi-http-fixture",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 575,
+      "report": {
+        "schemaVersion": 1,
+        "kind": "sdk-http-fixture",
+        "sdkVersion": "1.8.0",
+        "state": "completed",
+        "stopConfirmed": true,
+        "passed": true,
+        "errorCode": null,
+        "toolExecutions": 1,
+        "eventCounts": {
+          "state": 3,
+          "usage": 2,
+          "tool_request": 1,
+          "tool_result": 1,
+          "text_delta": 1
+        },
+        "httpRequests": 2,
+        "evidenceLimit": "Real Pi SDK with synthetic HTTP model; not Magpie or real model acceptance."
+      }
+    },
+    {
+      "name": "acp-subprocess-fixture",
+      "passed": true,
+      "exitCode": 0,
+      "durationMs": 1315,
+      "report": {
+        "schemaVersion": 1,
+        "kind": "protocol-fixture",
+        "sdkVersion": "2.13.2",
+        "protocol": "ACP v1 stdio",
+        "state": "completed",
+        "stopConfirmed": true,
+        "errorCode": null,
+        "eventCounts": {
+          "state": 3,
+          "text_delta": 1
+        },
+        "diagnostics": {
+          "protocolVersion": 1,
+          "sessionEstablished": true,
+          "processExited": true,
+          "stderrBytes": 0,
+          "cancelSent": false,
+          "timedOut": false
+        },
+        "evidenceLimit": "Synthetic subprocess wire test; not real Agent or model compatibility."
+      }
+    }
+  ],
+  "m0Complete": false,
+  "evidence": "local-synthetic-only",
+  "pending": [
+    "real Magpie models",
+    "real external Agent",
+    "durable workflows and restart",
+    "resource fencing and side-effect reconciliation"
+  ]
+}

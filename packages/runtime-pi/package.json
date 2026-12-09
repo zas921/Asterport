@@ -1,0 +1,11 @@
+{
+  "name": "@asterport/runtime-pi",
+  "version": "0.0.0-m0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/adapter.mjs" },
+  "dependencies": {
+    "@earendil-works/pi-agent-core": "1.8.0",
+    "@earendil-works/pi-ai": "1.8.0"
+  }
+}

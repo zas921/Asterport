@@ -1,0 +1,8 @@
+{
+  "name": "@asterport/runtime-acp",
+  "version": "0.0.0-m0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.mjs" },
+  "dependencies": { "@agentclientprotocol/sdk": "2.13.2" }
+}

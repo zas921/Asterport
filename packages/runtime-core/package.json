@@ -1,0 +1,11 @@
+{
+  "name": "@asterport/runtime-core",
+  "version": "0.0.0-m0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./contracts": "./src/contracts.ts",
+    "./admission": "./src/admission.ts",
+    "./lifecycle": "./src/lifecycle.ts"
+  }
+}

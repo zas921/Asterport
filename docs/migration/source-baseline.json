@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Read-only migration reference; not proof of production/source parity or completed acceptance.",
+  "startedAt": "2026-12-09T05:21:05.004Z",
+  "capturedAt": "2026-12-09T05:21:05.309Z",
+  "sourceLocation": "../source (relative to project root)",
+  "sourceGit": {
+    "status": "captured",
+    "head": "6a7006165235e8ccf54d056ff211cbf768ef3028",
+    "trackedDirtyEntryCount": 275
+  },
+  "gitMetadataStableDuringCapture": true,
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1067,
+      "sha256": "6d35a6bb107ae508da34636387f6208e75a6938e797bc0d5bfa9489d2ca95bad"
+    },
+    {
+      "path": "package.json",
+      "bytes": 2085,
+      "sha256": "9f55993498d67303fa795d163233fb8d769987a78318938100045847be55ef9d"
+    },
+    {
+      "path": "server/package.json",
+      "bytes": 1341,
+      "sha256": "49192b761bb787f9b2d2b3ad8ad8bea84331c8d36260d8bf3ca1ad746b1bac67"
+    },
+    {
+      "path": "pc/src/agent/core.js",
+      "bytes": 24796,
+      "sha256": "99425dc88a04bbbbf036ead70ac0fbb2f3b923204c3e3a8dbe864d7874ac5207"
+    },
+    {
+      "path": "pc/src/agent-runtime/index.js",
+      "bytes": 14178,
+      "sha256": "2acf07bfcc47844b9d45a9b7f434e87268b1ca2e67654b0fbf15d3829f99c205"
+    },
+    {
+      "path": "pc/src/agent-runtime/sandbox.js",
+      "bytes": 13742,
+      "sha256": "a5cf5ebf54309c8adaa0a14ab1e890d74cdc58fe3ce5ad15fa09fe77750de6e4"
+    },
+    {
+      "path": "server/src/devices/hub.ts",
+      "bytes": 52486,
+      "sha256": "265c1dcf0d209d1f2ed18ff363803415b343aa4a5a0f10a5b6dc1462fe2f87e6"
+    },
+    {
+      "path": "server/src/work/queue.ts",
+      "bytes": 24767,
+      "sha256": "fdc521e7b59add5be86a280edd4e3e3a17b2454bd5131582993a201df3150594"
+    },
+    {
+      "path": "server/src/agents/handoff-checkpoint.ts",
+      "bytes": 12320,
+      "sha256": "d96079994244c26a52dd4c6413cb682ac5c15bc3ccabacb26437130dc36c34ac"
+    },
+    {
+      "path": "server/src/turns/run-turn.ts",
+      "bytes": 35518,
+      "sha256": "974f28bfa6c1796a30f4b8fc3617bd1fc802f4043a05fdd8422d6ca8a8e3e6a5"
+    },
+    {
+      "path": "server/src/resource-admission.ts",
+      "bytes": 2990,
+      "sha256": "75c1ed9b3924842ac6d55b4e078df26d303c4f4b5bb84867ccd756a34d661736"
+    },
+    {
+      "path": "agent-computer/src/control.ts",
+      "bytes": 13892,
+      "sha256": "ad02e540e5447e326cd961e97231f89fcc2019448a59ac903a531e6b418a0197"
+    },
+    {
+      "path": "android/app/src/main/java/cn/ayase/chisabot/phone/PhoneAccessibilityService.kt",
+      "bytes": 36322,
+      "sha256": "a93b29b1013b691f671a37ee8b21c2c9c8ec976731b9da9fd73c41ce6e6b41d5"
+    },
+    {
+      "path": "server/tests/devices-hub-resume.test.ts",
+      "bytes": 12000,
+      "sha256": "f165d75e510d4ee8768e3a2f95865affc9c886e0583ab0dff3563a2a0a690dea"
+    },
+    {
+      "path": "server/tests/goal-recovery.integration.test.ts",
+      "bytes": 24911,
+      "sha256": "04ab0300e793b1b050cb4482cf9d55fdacfa21e09b910e043420c5fdc5288199"
+    }
+  ],
+  "blueprint": {
+    "path": "docs/blueprint.zh-CN.md",
+    "bytes": 158979,
+    "sha256": "1dddcf2b657c3b94633593bdae2bc5ebf4f541929bcbda454ab9e7f7eb155d94"
+  },
+  "limitations": [
+    "Only the explicit allowlist is hashed; this is not a full repository snapshot.",
+    "Git status excludes untracked files; private changed paths are neither saved nor printed.",
+    "The tracked dirty count includes Git porcelain entries, not a count of modified source lines.",
+    "Matching HEAD and dirty counts do not guarantee an atomic snapshot; concurrent edits may retain the same count.",
+    "No production system, deployed image, credentials, model service or device was accessed.",
+    "Existing test files were fingerprinted, not executed; their presence does not demonstrate passing tests."
+  ]
+}
